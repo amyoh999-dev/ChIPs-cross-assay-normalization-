@@ -1,0 +1,16 @@
+# large data
+*.bam
+*.bai
+*.bw
+*.npz
+
+# logs & temp
+*.log
+*.tmp
+
+# system
+.DS_Store
+
+# R / Python cache
+.Rhistory
+__pycache__/
